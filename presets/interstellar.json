@@ -159,7 +159,7 @@
                         "id": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
                         "name": "星图配色 · 最后执行",
                         "order": 6,
-                        "collapsed": false
+                        "collapsed": true
                     }
                 ],
                 "scripts": {
@@ -534,7 +534,7 @@
                         "id": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
                         "name": "星图配色 · 最后执行",
                         "order": 6,
-                        "collapsed": false,
+                        "collapsed": true,
                         "enabled": true,
                         "exclusive": false,
                         "note": ""
@@ -1185,9 +1185,9 @@
                     },
                     "d5d21cf2-61c7-4d8a-9043-77a54cf992ed": {
                         "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
-                        "order": 0,
                         "starred": false,
-                        "note": ""
+                        "note": "",
+                        "order": 0
                     }
                 },
                 "version": 1
@@ -1779,7 +1779,7 @@
             },
             {
                 "id": "d5d21cf2-61c7-4d8a-9043-77a54cf992ed",
-                "scriptName": "【星间】星图柔灰 45%（最后执行，关闭恢复随主题）",
+                "scriptName": "星图柔灰 45%（加灰调，关闭恢复原色调）",
                 "findRegex": "/(\\.theme-is(?:[123]|[fm]-[123]-(?:archive|threads|memory|volumes)|rf-(?:orbits|folio))\\b[^{}]*\\{[^{}]*?(?:--if-line:|--line:|--cf-art:|color:)color-mix\\(in srgb,)(var\\(--SmartThemeBodyColor,currentColor\\)(?= (?:42|56|58)%,transparent\\))|var\\(--SmartThemeQuoteColor,var\\(--SmartThemeBodyColor,currentColor\\)\\)(?= 92%,transparent\\)))/g",
                 "replaceString": "$1color-mix(in srgb,$2 55%,#a4a39d 45%)",
                 "trimStrings": [],
@@ -2452,7 +2452,7 @@
                     "identifier": "6173d004-df17-446c-ae1c-03fddfaa5d29"
                 },
                 {
-                    "enabled": true,
+                    "enabled": false,
                     "identifier": "6384b639-1fee-4a9f-89df-f3ca30cbb169"
                 },
                 {
@@ -2481,5 +2481,5 @@
     "request_images": false,
     "request_image_aspect_ratio": "",
     "request_image_resolution": "",
-    "name": "✦ 星间 · INTERSTELLAR v0.54 · 柔灰"
+    "name": "✦ 星间 · INTERSTELLAR v0.55"
 }
