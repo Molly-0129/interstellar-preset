@@ -154,6 +154,12 @@
                         "name": "总结美化·随主题",
                         "order": 5,
                         "collapsed": true
+                    },
+                    {
+                        "id": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "name": "星图配色 · 最后执行",
+                        "order": 6,
+                        "collapsed": false
                     }
                 ],
                 "scripts": {
@@ -267,6 +273,10 @@
                     },
                     "4324130a-d848-4652-a752-9310d5f2b6aa": {
                         "groupId": "287aff7f-8ca7-4262-be3a-55ef0fc18a93",
+                        "order": 0
+                    },
+                    "d5d21cf2-61c7-4d8a-9043-77a54cf992ed": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
                         "order": 0
                     }
                 },
@@ -516,6 +526,15 @@
                         "name": "总结美化·随主题",
                         "order": 5,
                         "collapsed": true,
+                        "enabled": true,
+                        "exclusive": false,
+                        "note": ""
+                    },
+                    {
+                        "id": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "name": "星图配色 · 最后执行",
+                        "order": 6,
+                        "collapsed": false,
                         "enabled": true,
                         "exclusive": false,
                         "note": ""
@@ -1163,6 +1182,12 @@
                         "starred": false,
                         "note": "",
                         "order": 0
+                    },
+                    "d5d21cf2-61c7-4d8a-9043-77a54cf992ed": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "order": 0,
+                        "starred": false,
+                        "note": ""
                     }
                 },
                 "version": 1
@@ -1751,6 +1776,23 @@
                 "scriptName": "随主题【星间】普通大总结 · 极简天体索引（同类三选一）",
                 "substituteRegex": 0,
                 "trimStrings": []
+            },
+            {
+                "id": "d5d21cf2-61c7-4d8a-9043-77a54cf992ed",
+                "scriptName": "【星间】星图柔灰 45%（最后执行，关闭恢复随主题）",
+                "findRegex": "/(\\.theme-is(?:[123]|[fm]-[123]-(?:archive|threads|memory|volumes)|rf-(?:orbits|folio))\\b[^{}]*\\{[^{}]*?(?:--if-line:|--line:|--cf-art:|color:)color-mix\\(in srgb,)(var\\(--SmartThemeBodyColor,currentColor\\)(?= (?:42|56|58)%,transparent\\))|var\\(--SmartThemeQuoteColor,var\\(--SmartThemeBodyColor,currentColor\\)\\)(?= 92%,transparent\\)))/g",
+                "replaceString": "$1color-mix(in srgb,$2 55%,#a4a39d 45%)",
+                "trimStrings": [],
+                "placement": [
+                    2
+                ],
+                "disabled": false,
+                "markdownOnly": true,
+                "promptOnly": false,
+                "runOnEdit": true,
+                "substituteRegex": 0,
+                "minDepth": null,
+                "maxDepth": null
             }
         ]
     },
@@ -2439,5 +2481,5 @@
     "request_images": false,
     "request_image_aspect_ratio": "",
     "request_image_resolution": "",
-    "name": "✦ 星间 · INTERSTELLAR v0.54"
+    "name": "✦ 星间 · INTERSTELLAR v0.54 · 柔灰"
 }
