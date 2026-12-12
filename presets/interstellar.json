@@ -278,6 +278,22 @@
                     "d5d21cf2-61c7-4d8a-9043-77a54cf992ed": {
                         "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
                         "order": 0
+                    },
+                    "b69e4cac-ea03-4578-99df-c07bb97730a8": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "order": 1
+                    },
+                    "e7b9b245-66d4-418f-8ca9-b261d05d9d80": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "order": 2
+                    },
+                    "c914cbd3-ee3d-4d7f-aa28-33c687390db9": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "order": 3
+                    },
+                    "6c2d3dab-198d-4576-9a10-961cd72efbc4": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "order": 4
                     }
                 },
                 "ungrouped": {
@@ -536,7 +552,7 @@
                         "order": 6,
                         "collapsed": true,
                         "enabled": true,
-                        "exclusive": false,
+                        "exclusive": true,
                         "note": ""
                     }
                 ],
@@ -1188,6 +1204,30 @@
                         "starred": false,
                         "note": "",
                         "order": 0
+                    },
+                    "b69e4cac-ea03-4578-99df-c07bb97730a8": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "starred": false,
+                        "note": "",
+                        "order": 1
+                    },
+                    "e7b9b245-66d4-418f-8ca9-b261d05d9d80": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "starred": false,
+                        "note": "",
+                        "order": 2
+                    },
+                    "c914cbd3-ee3d-4d7f-aa28-33c687390db9": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "starred": false,
+                        "note": "",
+                        "order": 3
+                    },
+                    "6c2d3dab-198d-4576-9a10-961cd72efbc4": {
+                        "groupId": "d7385de8-93c1-4923-90bb-e084fb35ac9c",
+                        "starred": false,
+                        "note": "",
+                        "order": 4
                     }
                 },
                 "version": 1
@@ -1787,6 +1827,74 @@
                     2
                 ],
                 "disabled": false,
+                "markdownOnly": true,
+                "promptOnly": false,
+                "runOnEdit": true,
+                "substituteRegex": 0,
+                "minDepth": null,
+                "maxDepth": null
+            },
+            {
+                "id": "b69e4cac-ea03-4578-99df-c07bb97730a8",
+                "scriptName": "星图褪色 75%（降低饱和度，关闭恢复原色调）",
+                "findRegex": "/(\\.theme-is(?:[123] \\.art|[fm]-[123]-(?:archive|threads|memory|volumes) \\.if-heading-art|rf-(?:orbits|folio) \\.cf-art)\\{)(?=position:absolute;)/g",
+                "replaceString": "$1filter:saturate(25%);",
+                "trimStrings": [],
+                "placement": [
+                    2
+                ],
+                "disabled": true,
+                "markdownOnly": true,
+                "promptOnly": false,
+                "runOnEdit": true,
+                "substituteRegex": 0,
+                "minDepth": null,
+                "maxDepth": null
+            },
+            {
+                "id": "e7b9b245-66d4-418f-8ca9-b261d05d9d80",
+                "scriptName": "星图雾面 60%（柔化线条，关闭恢复原色调）",
+                "findRegex": "/(\\.theme-is(?:[123] \\.art|[fm]-[123]-(?:archive|threads|memory|volumes) \\.if-heading-art|rf-(?:orbits|folio) \\.cf-art)\\{)(?=position:absolute;)/g",
+                "replaceString": "$1filter:contrast(76%) blur(0.54px) opacity(88%);",
+                "trimStrings": [],
+                "placement": [
+                    2
+                ],
+                "disabled": true,
+                "markdownOnly": true,
+                "promptOnly": false,
+                "runOnEdit": true,
+                "substituteRegex": 0,
+                "minDepth": null,
+                "maxDepth": null
+            },
+            {
+                "id": "c914cbd3-ee3d-4d7f-aa28-33c687390db9",
+                "scriptName": "星图旧纸 75%（加暖棕调，关闭恢复原色调）",
+                "findRegex": "/(\\.theme-is(?:[123]|[fm]-[123]-(?:archive|threads|memory|volumes)|rf-(?:orbits|folio))\\b[^{}]*\\{[^{}]*?(?:--if-line:|--line:|--cf-art:|color:)color-mix\\(in srgb,)(var\\(--SmartThemeBodyColor,currentColor\\)(?= (?:42|56|58)%,transparent\\))|var\\(--SmartThemeQuoteColor,var\\(--SmartThemeBodyColor,currentColor\\)\\)(?= 92%,transparent\\)))/g",
+                "replaceString": "$1color-mix(in srgb,$2 25%,#bc905c 75%)",
+                "trimStrings": [],
+                "placement": [
+                    2
+                ],
+                "disabled": true,
+                "markdownOnly": true,
+                "promptOnly": false,
+                "runOnEdit": true,
+                "substituteRegex": 0,
+                "minDepth": null,
+                "maxDepth": null
+            },
+            {
+                "id": "6c2d3dab-198d-4576-9a10-961cd72efbc4",
+                "scriptName": "星图月光 75%（加冷蓝灰调，关闭恢复原色调）",
+                "findRegex": "/(\\.theme-is(?:[123]|[fm]-[123]-(?:archive|threads|memory|volumes)|rf-(?:orbits|folio))\\b[^{}]*\\{[^{}]*?(?:--if-line:|--line:|--cf-art:|color:)color-mix\\(in srgb,)(var\\(--SmartThemeBodyColor,currentColor\\)(?= (?:42|56|58)%,transparent\\))|var\\(--SmartThemeQuoteColor,var\\(--SmartThemeBodyColor,currentColor\\)\\)(?= 92%,transparent\\)))/g",
+                "replaceString": "$1color-mix(in srgb,$2 25%,#8daacb 75%)",
+                "trimStrings": [],
+                "placement": [
+                    2
+                ],
+                "disabled": true,
                 "markdownOnly": true,
                 "promptOnly": false,
                 "runOnEdit": true,
