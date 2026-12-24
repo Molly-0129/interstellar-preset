@@ -12,37 +12,44 @@
             "enabled": true
           },
           {
+            "id": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
+            "name": "模型适配",
+            "order": 1,
+            "collapsed": true,
+            "enabled": true
+          },
+          {
             "id": "98333f88-0587-4f82-b1f0-542fd8c62ef8",
             "name": "字数控制",
-            "order": 1,
+            "order": 2,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "f20eb446-804e-4b12-9977-a8087a52f2ea",
             "name": "人称",
-            "order": 2,
+            "order": 3,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "e7a00125-c0d6-475f-bf33-4e421e1d90e5",
             "name": "抢/不抢话",
-            "order": 3,
+            "order": 4,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "d092f6ea-eab4-400e-bef2-cacfc5faa369",
             "name": "评论区",
-            "order": 4,
+            "order": 5,
             "collapsed": true,
             "enabled": false
           },
           {
             "id": "9af938be-b305-440a-b9c8-f7730b4c271d",
             "name": "背景和历史对话",
-            "order": 5,
+            "order": 6,
             "collapsed": true,
             "enabled": true
           }
@@ -115,10 +122,13 @@
             "groupId": "9af938be-b305-440a-b9c8-f7730b4c271d"
           },
           "ba4f8335-3536-477e-a190-eb02309d00d8": {
-            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d"
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c"
           },
           "c3f395c8-1bb5-4386-9155-92292deb9ed8": {
-            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d"
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c"
+          },
+          "eb4eb720-9370-439e-89da-b50b4db1b220": {
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c"
           }
         }
       },
@@ -652,9 +662,18 @@
             "note": "谈恋爱开"
           },
           {
+            "id": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
+            "name": "模型适配",
+            "order": 1,
+            "collapsed": true,
+            "enabled": true,
+            "exclusive": false,
+            "note": "4A 推荐个性化亲密关系；4C 推荐经历留痕、剧情驱动力。按需独立开关。"
+          },
+          {
             "id": "98333f88-0587-4f82-b1f0-542fd8c62ef8",
             "name": "字数控制",
-            "order": 1,
+            "order": 2,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -663,7 +682,7 @@
           {
             "id": "f20eb446-804e-4b12-9977-a8087a52f2ea",
             "name": "人称",
-            "order": 2,
+            "order": 3,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -672,7 +691,7 @@
           {
             "id": "e7a00125-c0d6-475f-bf33-4e421e1d90e5",
             "name": "抢/不抢话",
-            "order": 3,
+            "order": 4,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -681,7 +700,7 @@
           {
             "id": "d092f6ea-eab4-400e-bef2-cacfc5faa369",
             "name": "评论区",
-            "order": 4,
+            "order": 5,
             "collapsed": true,
             "enabled": false,
             "exclusive": false,
@@ -690,7 +709,7 @@
           {
             "id": "9af938be-b305-440a-b9c8-f7730b4c271d",
             "name": "背景和历史对话",
-            "order": 5,
+            "order": 6,
             "collapsed": true,
             "enabled": true,
             "exclusive": false,
@@ -809,12 +828,17 @@
             "note": ""
           },
           "ba4f8335-3536-477e-a190-eb02309d00d8": {
-            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d",
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
             "starred": false,
             "note": ""
           },
           "c3f395c8-1bb5-4386-9155-92292deb9ed8": {
-            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d",
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
+            "starred": false,
+            "note": ""
+          },
+          "eb4eb720-9370-439e-89da-b50b4db1b220": {
+            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
             "starred": false,
             "note": ""
           }
@@ -3609,14 +3633,10 @@
       "identifier": "agentSystemPrompt",
       "name": "Agent System Prompt",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "system",
       "content": "",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true
     },
     {
       "identifier": "main",
@@ -3705,6 +3725,23 @@
       "system_prompt": false,
       "marker": false,
       "forbid_overrides": false
+    },
+    {
+      "identifier": "eb4eb720-9370-439e-89da-b50b4db1b220",
+      "name": "剧情驱动力（4C 开）",
+      "enabled": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
+      "role": "system",
+      "content": "<剧情驱动力>\n搭档，你也可以主动发起故事。即使{{user}}只写了一个日常动作，或暂时没有提出新的方向，你也可以接着往下讲。\n【让人物先行动】\n留意当下谁有一件想办的事，谁有理由在此刻行动。人物可以主动联系别人、争取机会、改变安排，也可以彼此合作、隐瞒或拒绝。让人物按照自己的性情和处境去做，写到这份行动触及另一个人，或给眼前的局面带来实际影响。\n【让铺垫走到下文】\n重拾一条线索时，从它上次停下的地方继续。约定到了日子，就让赴约、失约或变故真正发生；一个人已经作出决定，就看看ta如何付诸行动，又遇到了什么。反复提醒读者某件事即将发生，会消磨最初的期待。\n已有线索暂时无法展开时，也可以从人物的工作、交往与生活环境中，创造此前未曾提及、却合乎情理的新机会和新麻烦。\n【把镜头留给值得展开的场面】\n群像无需轮流出场。一个场面也写足人物之间的来往。其他人可以连续多轮留在画外，等他们的行动产生影响时，再让读者发现这段时间里发生了什么。\n尤其在收尾时，若切换视角只能再次说明某人仍在忙碌、惦念或等待，就在当前场景结束。\n在相似的生活已经写过时，可以略去重复的过程，来到下一次值得细写的时刻。让人物有许多事情可做。\n</剧情驱动力>",
+      "system_prompt": false,
+      "marker": false,
+      "forbid_overrides": false,
+      "injection_trigger": [],
+      "attach_role": "user",
+      "attach_index": 1,
+      "attach_side": "end"
     },
     {
       "identifier": "enhanceDefinitions",
@@ -3962,14 +3999,10 @@
       "identifier": "agentTask",
       "name": "Agent Task",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "user",
       "content": "",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true
     },
     {
       "identifier": "chatHistory",
@@ -4027,14 +4060,10 @@
       "identifier": "agentResults",
       "name": "Agent Results",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "system",
       "content": "",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true
     },
     {
       "identifier": "nsfw",
@@ -4134,10 +4163,14 @@
         },
         {
           "identifier": "c3f395c8-1bb5-4386-9155-92292deb9ed8",
-          "enabled": true
+          "enabled": false
         },
         {
           "identifier": "ba4f8335-3536-477e-a190-eb02309d00d8",
+          "enabled": true
+        },
+        {
+          "identifier": "eb4eb720-9370-439e-89da-b50b4db1b220",
           "enabled": true
         },
         {
