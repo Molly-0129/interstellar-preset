@@ -1,7 +1,7 @@
 const panelId = 'interstellar-preset-panel';
 const editions = [
     ['Argon v0.66', 'argon.json'],
-    ['Carbon v0.66', 'interstellar.json'],
+    ['Carbon v0.67', 'interstellar.json'],
 ];
 
 function mountPanel() {
