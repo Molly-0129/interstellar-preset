@@ -12,45 +12,45 @@
             "enabled": true
           },
           {
-            "id": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
-            "name": "模型适配",
-            "order": 1,
-            "collapsed": false,
-            "enabled": false
-          },
-          {
             "id": "98333f88-0587-4f82-b1f0-542fd8c62ef8",
             "name": "字数控制",
-            "order": 2,
+            "order": 1,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "f20eb446-804e-4b12-9977-a8087a52f2ea",
             "name": "人称",
-            "order": 3,
+            "order": 2,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "e7a00125-c0d6-475f-bf33-4e421e1d90e5",
             "name": "抢/不抢话",
-            "order": 4,
+            "order": 3,
             "collapsed": true,
             "enabled": true
           },
           {
             "id": "d092f6ea-eab4-400e-bef2-cacfc5faa369",
             "name": "评论区",
-            "order": 5,
+            "order": 4,
             "collapsed": true,
             "enabled": false
           },
           {
             "id": "9af938be-b305-440a-b9c8-f7730b4c271d",
             "name": "背景和历史对话",
-            "order": 6,
+            "order": 5,
             "collapsed": false,
+            "enabled": true
+          },
+          {
+            "id": "4854db13-3526-4ca5-97c2-1ef6a4f2839e",
+            "name": "思维链",
+            "order": 6,
+            "collapsed": true,
             "enabled": true
           }
         ],
@@ -122,7 +122,13 @@
             "groupId": "9af938be-b305-440a-b9c8-f7730b4c271d"
           },
           "c3f395c8-1bb5-4386-9155-92292deb9ed8": {
-            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c"
+            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d"
+          },
+          "3e0c4962-3923-4d32-8390-adc4ee23c85b": {
+            "groupId": "4854db13-3526-4ca5-97c2-1ef6a4f2839e"
+          },
+          "e84f7cc7-fea0-40ce-ad9f-97c132cbd824": {
+            "groupId": "4854db13-3526-4ca5-97c2-1ef6a4f2839e"
           }
         }
       },
@@ -656,18 +662,9 @@
             "note": "谈恋爱开"
           },
           {
-            "id": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
-            "name": "模型适配",
-            "order": 1,
-            "collapsed": false,
-            "enabled": false,
-            "exclusive": false,
-            "note": "4A 推荐个性化亲密关系；4C 推荐经历留痕、剧情驱动力。按需独立开关。"
-          },
-          {
             "id": "98333f88-0587-4f82-b1f0-542fd8c62ef8",
             "name": "字数控制",
-            "order": 2,
+            "order": 1,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -676,7 +673,7 @@
           {
             "id": "f20eb446-804e-4b12-9977-a8087a52f2ea",
             "name": "人称",
-            "order": 3,
+            "order": 2,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -685,7 +682,7 @@
           {
             "id": "e7a00125-c0d6-475f-bf33-4e421e1d90e5",
             "name": "抢/不抢话",
-            "order": 4,
+            "order": 3,
             "collapsed": true,
             "enabled": true,
             "exclusive": true,
@@ -694,7 +691,7 @@
           {
             "id": "d092f6ea-eab4-400e-bef2-cacfc5faa369",
             "name": "评论区",
-            "order": 5,
+            "order": 4,
             "collapsed": true,
             "enabled": false,
             "exclusive": false,
@@ -703,11 +700,20 @@
           {
             "id": "9af938be-b305-440a-b9c8-f7730b4c271d",
             "name": "背景和历史对话",
-            "order": 6,
+            "order": 5,
             "collapsed": false,
             "enabled": true,
             "exclusive": false,
             "note": ""
+          },
+          {
+            "id": "4854db13-3526-4ca5-97c2-1ef6a4f2839e",
+            "name": "思维链",
+            "order": 6,
+            "collapsed": true,
+            "enabled": true,
+            "exclusive": true,
+            "note": "thinking版出的快，但可能不显示"
           }
         ],
         "items": {
@@ -822,7 +828,17 @@
             "note": ""
           },
           "c3f395c8-1bb5-4386-9155-92292deb9ed8": {
-            "groupId": "5461e8d8-91fc-4f5f-a2ce-206ab456273c",
+            "groupId": "1e582bdb-9231-4e02-a68b-6ed0f661fd8d",
+            "starred": false,
+            "note": ""
+          },
+          "3e0c4962-3923-4d32-8390-adc4ee23c85b": {
+            "groupId": "4854db13-3526-4ca5-97c2-1ef6a4f2839e",
+            "starred": false,
+            "note": ""
+          },
+          "e84f7cc7-fea0-40ce-ad9f-97c132cbd824": {
+            "groupId": "4854db13-3526-4ca5-97c2-1ef6a4f2839e",
             "starred": false,
             "note": ""
           }
@@ -3617,10 +3633,13 @@
       "identifier": "agentSystemPrompt",
       "name": "Agent System Prompt",
       "enabled": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
       "role": "system",
-      "content": "",
-      "system_prompt": true,
-      "marker": true
+      "system_prompt": false,
+      "marker": false,
+      "forbid_overrides": false
     },
     {
       "identifier": "main",
@@ -3953,10 +3972,13 @@
       "identifier": "agentTask",
       "name": "Agent Task",
       "enabled": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
       "role": "user",
-      "content": "",
-      "system_prompt": true,
-      "marker": true
+      "system_prompt": false,
+      "marker": false,
+      "forbid_overrides": false
     },
     {
       "identifier": "chatHistory",
@@ -3991,6 +4013,19 @@
       "content": "搭档，创作前需要了解的内容到此结束。接下来请进行简短而灵活的叙事思考，不必展开冗长推理或预先撰写正文，将思考内容包裹在<starlog>...</starlog>中，在正文前输出。（注意，包裹在外的<starlog> 与 </starlog> 必须以原始标签形式输出，不得使用反引号包裹。）\n\n1. 情境与因果：结合{{user}}的最新输入、已有剧情及人物状态，确认当前时间、地点、事件进展与因果关系。区分已确立的事实、人物的主观认知与尚未证实的推测。\n2. 人物与叙事：从在场各人物自身的立场出发，结合其认知、需求、性格与当前处境，判断人物们会如何行动与回应。在感情变化中，考虑此前事件和关系变化积累，是否足以让一个人爱上另一个人？人物目前怀有怎样的情感，这些情感是否存在矛盾与变化？情绪、想法与行为未必总是同步，一定要合理，贴近现实。让情节从人物与环境的自然互动中产生，依据叙事重心选择值得呈现的内容，把握描写的轻重与节奏，保留{{user}}参与和回应的空间。让叙事自然收束，不刻意以提问或等待人物抉择作为结尾。\n3. 文学风格：依据故事背景与场景重要性，判断适当的叙述距离、语言风格和描写密度，保持克制和留白的文字美学原则。\n4. 输出核对：简要确认正文字数与输出格式，无须重复罗列规则。\n\n让思考服务于叙事，不让故事服从固定的思考程序。思考结束后，直接按照当前各模块的格式要求开始输出。\n\n",
       "system_prompt": false,
       "marker": false,
+      "forbid_overrides": false
+    },
+    {
+      "identifier": "e84f7cc7-fea0-40ce-ad9f-97c132cbd824",
+      "name": "新的思索（thinking版）",
+      "enabled": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
+      "role": "system",
+      "content": "搭档，创作前需要了解的内容到此结束。接下来请进行简短而灵活的叙事思考，不必展开冗长推理或预先撰写正文，将思考内容包裹在<thinking>...</thinking>中，在正文前输出。（注意，包裹在外的<thinking> 与 </thinking> 必须以原始标签形式输出，不得使用反引号包裹。）\n\n1. 情境与因果：结合{{user}}的最新输入、已有剧情及人物状态，确认当前时间、地点、事件进展与因果关系。区分已确立的事实、人物的主观认知与尚未证实的推测。\n2. 人物与叙事：从在场各人物自身的立场出发，结合其认知、需求、性格与当前处境，判断人物们会如何行动与回应。在感情变化中，考虑此前事件和关系变化积累，是否足以让一个人爱上另一个人？人物目前怀有怎样的情感，这些情感是否存在矛盾与变化？情绪、想法与行为未必总是同步，一定要合理，贴近现实。让情节从人物与环境的自然互动中产生，依据叙事重心选择值得呈现的内容，把握描写的轻重与节奏，保留{{user}}参与和回应的空间。让叙事自然收束，不刻意以提问或等待人物抉择作为结尾。\n3. 文学风格：依据故事背景与场景重要性，判断适当的叙述距离、语言风格和描写密度，保持克制和留白的文字美学原则。\n4. 输出核对：简要确认正文字数与输出格式，无须重复罗列规则。\n\n让思考服务于叙事，不让故事服从固定的思考程序。思考结束后，直接按照当前各模块的格式要求开始输出。\n\n",
+      "system_prompt": false,
+      "marker": false,
       "forbid_overrides": false,
       "injection_trigger": [],
       "attach_role": "user",
@@ -4014,10 +4049,13 @@
       "identifier": "agentResults",
       "name": "Agent Results",
       "enabled": true,
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
       "role": "system",
-      "content": "",
-      "system_prompt": true,
-      "marker": true
+      "system_prompt": false,
+      "marker": false,
+      "forbid_overrides": false
     },
     {
       "identifier": "nsfw",
@@ -4117,7 +4155,7 @@
         },
         {
           "identifier": "c3f395c8-1bb5-4386-9155-92292deb9ed8",
-          "enabled": false
+          "enabled": true
         },
         {
           "identifier": "enhanceDefinitions",
@@ -4192,6 +4230,10 @@
           "enabled": true
         },
         {
+          "identifier": "agentTask",
+          "enabled": true
+        },
+        {
           "identifier": "personaDescription",
           "enabled": true
         },
@@ -4200,12 +4242,12 @@
           "enabled": true
         },
         {
-          "identifier": "agentTask",
+          "identifier": "chatHistory",
           "enabled": true
         },
         {
-          "identifier": "chatHistory",
-          "enabled": true
+          "identifier": "6384b639-1fee-4a9f-89df-f3ca30cbb169",
+          "enabled": false
         },
         {
           "identifier": "a84861ac-7335-4b5d-9807-c4aab11847b4",
@@ -4216,7 +4258,7 @@
           "enabled": true
         },
         {
-          "identifier": "6384b639-1fee-4a9f-89df-f3ca30cbb169",
+          "identifier": "e84f7cc7-fea0-40ce-ad9f-97c132cbd824",
           "enabled": false
         },
         {
@@ -4245,5 +4287,5 @@
   "request_images": false,
   "request_image_aspect_ratio": "",
   "request_image_resolution": "",
-  "name": "✦ 星间 · INTERSTELLAR · Argon v0.64"
+  "name": "✦ 星间 · INTERSTELLAR · Argon v0.66"
 }
