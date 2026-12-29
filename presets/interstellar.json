@@ -29,13 +29,10 @@
       "identifier": "agentSystemPrompt",
       "name": "Agent System Prompt",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "system",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true,
+      "content": ""
     },
     {
       "identifier": "main",
@@ -94,10 +91,14 @@
       "injection_depth": 4,
       "injection_order": 100,
       "role": "system",
-      "content": "<慢节奏亲密>\n在角色进行亲密行为时，不急着结束，放慢节奏，享受过程。\n尤其不要在一次输出内结束。\n</慢节奏亲密>",
+      "content": "<慢节奏亲密>\n在角色进行亲密行为时，不急着结束，放慢节奏，享受过程。尤其不要在一次输出内结束。\n亲密场景的节奏由参与者之间的互动自然调节。人物自身的欲望、感受、言语、动作与彼此的回应，足以构成丰富而持续的叙事发展。\n尊重人物的私人空间与独处时光。除非已有充分的情节铺垫，避免刻意借助第三人的介入、外界动静或突发事件延缓亲密进程。\n</慢节奏亲密>",
       "system_prompt": false,
       "marker": false,
-      "forbid_overrides": false
+      "forbid_overrides": false,
+      "injection_trigger": [],
+      "attach_role": "user",
+      "attach_index": 1,
+      "attach_side": "end"
     },
     {
       "identifier": "c3f395c8-1bb5-4386-9155-92292deb9ed8",
@@ -403,13 +404,10 @@
       "identifier": "agentTask",
       "name": "Agent Task",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "user",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true,
+      "content": ""
     },
     {
       "identifier": "a84861ac-7335-4b5d-9807-c4aab11847b4",
@@ -480,13 +478,10 @@
       "identifier": "agentResults",
       "name": "Agent Results",
       "enabled": true,
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
       "role": "system",
-      "system_prompt": false,
-      "marker": false,
-      "forbid_overrides": false
+      "system_prompt": true,
+      "marker": true,
+      "content": ""
     },
     {
       "identifier": "nsfw",
@@ -610,7 +605,7 @@
         },
         {
           "identifier": "26eee3c1-bdc4-40c5-bbcd-11d8ea62f8ec",
-          "enabled": false
+          "enabled": true
         },
         {
           "identifier": "c6596879-6473-476f-8951-d370f14f2efe",
@@ -4343,5 +4338,5 @@
       }
     ]
   },
-  "name": "✦ 星间 · INTERSTELLAR · Carbon v0.67"
+  "name": "✦ 星间 · INTERSTELLAR · Carbon v0.68"
 }
